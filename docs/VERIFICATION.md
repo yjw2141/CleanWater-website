@@ -1,5 +1,7 @@
 # MVP 검증 기록
 
+> 이 문서는 최초 MVP의 검증 기록입니다. 첨부 화면을 반영한 최신 개편 결과는 `REFERENCE_VERIFICATION.md`를 확인하세요.
+
 ## 빌드
 
 - `npm install` 완료, `package-lock.json` 생성.
