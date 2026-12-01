@@ -1,18 +1,15 @@
 import { Link } from "react-router-dom";
 import {
   Activity,
-  Check,
   CircleCheck,
-  ClipboardCheck,
   Droplets,
   Gauge,
-  Phone,
   Settings2,
   ShieldCheck,
   Wrench,
-} from "lucide-react";
-import { BRAND_ASSETS } from "../data/roData";
+} from "../components/icons";
 import Telemetry from "../components/Telemetry";
+import { IndustrialWaterFlowHero } from "../../components/ui/industrial-water-flow";
 import ProcessFlow from "../components/ProcessFlow";
 import ServiceList from "../components/ServiceList";
 import { CaseList } from "../components/CaseList";
@@ -21,53 +18,7 @@ import { DemoNotice, FAQ, SectionHeading } from "../components/UI";
 export default function HomePage() {
   return (
     <>
-      <section className="hero">
-        <div className="container hero-layout">
-          <div className="hero-copy">
-            <div className="hero-tag">
-              <span />
-              INDUSTRIAL WATER ENGINEERING
-            </div>
-            <h1>
-              공정의 안정성,
-              <br />
-              <span>물의 기술</span>에서 시작됩니다.
-            </h1>
-            <p>
-              산업용 RO 설비 설계부터 정밀 수질 진단,
-              <br className="desktop-break" />
-              CIP 세정과 운영·유지관리까지.
-              <br className="desktop-break" />
-              현장에 맞는 수처리 솔루션을 함께 만듭니다.
-            </p>
-            <div className="hero-actions">
-              <a className="button" href="#audit-form">
-                <ClipboardCheck size={17} />
-                현장 수질 진단 신청
-              </a>
-              <a className="button secondary" href={BRAND_ASSETS.phoneTel}>
-                <Phone size={16} />
-                엔지니어 상담
-              </a>
-            </div>
-            <div className="hero-checks">
-              <span>
-                <Check size={15} />
-                공정 맞춤 설계
-              </span>
-              <span>
-                <Check size={15} />
-                수질 중심 진단
-              </span>
-              <span>
-                <Check size={15} />
-                운영·유지관리
-              </span>
-            </div>
-          </div>
-          <Telemetry />
-        </div>
-      </section>
+      <IndustrialWaterFlowHero />
       <div className="industry-strip">
         <div className="container">
           <span className="industry-strip-label">
@@ -81,6 +32,29 @@ export default function HomePage() {
           </div>
         </div>
       </div>
+      <section className="section surface home-operations">
+        <div className="container home-operations-layout">
+          <div className="home-operations-copy">
+            <span className="eyebrow">
+              FROM PURE WATER TO STABLE OPERATIONS
+            </span>
+            <h2>
+              깨끗한 흐름이
+              <br />
+              안정적인 공정으로 이어지도록.
+            </h2>
+            <p>
+              원수의 특성부터 사용 지점의 수질까지.
+              <br />
+              설계와 정밀 진단, 운영·유지관리를 하나의 흐름으로 연결합니다.
+            </p>
+            <Link className="text-link" to="/maintenance">
+              운영·유지관리 살펴보기
+            </Link>
+          </div>
+          <Telemetry />
+        </div>
+      </section>
       <section className="section" id="engineering">
         <div className="container">
           <SectionHeading
@@ -154,7 +128,7 @@ export default function HomePage() {
       <section className="section surface">
         <div className="container">
           <SectionHeading
-            eyebrow="WHY CLEANWATERTECH"
+            eyebrow="WHY CLEANWATERLABS"
             title="설비보다 먼저, 공정을 이해합니다"
           />
           <div className="principles">

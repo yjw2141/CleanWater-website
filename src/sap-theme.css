@@ -1,0 +1,900 @@
+/* DESIGN.md governs paint and typography. Existing layout and motion stay in their original files. */
+:root {
+  --font-ui: "Inter Variable", "Noto Sans KR Variable", sans-serif;
+  --sap-primary: #0057d2;
+  --sap-primary-deep: #0040b0;
+  --sap-on-primary: #ffffff;
+  --sap-navy: #022879;
+  --sap-sky: #6bc0ff;
+  --sap-canvas: #ffffff;
+  --sap-chrome: #f5f6f7;
+  --sap-band: #eaecee;
+  --sap-band-blue: #ebf8ff;
+  --sap-band-lavender: #f7f4ff;
+  --sap-ink: #000000;
+  --sap-lead: #3c3c3c;
+  --sap-body: #223548;
+  --sap-list: #354a5f;
+  --sap-meta: #475e75;
+  --sap-nav: #545454;
+  --sap-rule: rgb(71 94 117 / 22%);
+  --text: var(--sap-ink);
+  --muted: var(--sap-body);
+  --subtle: var(--sap-meta);
+  --line: var(--sap-rule);
+  --surface: var(--sap-chrome);
+  --blue: var(--sap-primary);
+  --blue-soft: var(--sap-band-blue);
+  --radius: 8px;
+  --space-10: 72px;
+  font-family: var(--font-ui);
+  color: var(--sap-body);
+}
+body {
+  background: var(--sap-canvas);
+}
+h1,
+h2,
+h3,
+h4 {
+  color: var(--sap-ink);
+  letter-spacing: 0;
+}
+h1 {
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+h2,
+.section-heading h2,
+.home-operations-copy h2 {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+h3 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+p {
+  color: var(--sap-body);
+  font-size: 18px;
+  line-height: 1.5;
+}
+.section {
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+.section-heading {
+  margin-bottom: 40px;
+}
+.section-heading p,
+.page-intro p,
+.home-operations-copy > p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.eyebrow,
+.hero-tag,
+.industry-strip-label {
+  color: var(--sap-meta);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.site-header {
+  background: var(--sap-chrome);
+  border-bottom-color: transparent;
+}
+.header-inner {
+  height: 60px;
+  gap: 24px;
+}
+.desktop-nav {
+  gap: 20px;
+}
+.desktop-nav a {
+  color: var(--sap-nav);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+.desktop-nav a.active {
+  color: var(--sap-primary);
+  font-weight: 500;
+}
+.brand,
+.brand-light {
+  color: var(--sap-ink);
+}
+.brand {
+  font-size: 22px;
+}
+.brand small {
+  font-size: 9px;
+  color: var(--sap-nav);
+}
+.brand-mark {
+  color: var(--sap-primary);
+}
+.mobile-nav {
+  background: var(--sap-chrome);
+}
+.hero {
+  background: var(--sap-canvas);
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+.hero h1 {
+  font-size: clamp(36px, 3.5vw, 57px);
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.hero h1 > span {
+  color: var(--sap-ink);
+}
+.hero-copy > p {
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--sap-lead);
+  margin-top: 24px;
+}
+.hero-checks span {
+  font-size: 14px;
+  color: var(--sap-list);
+}
+.button,
+.button.compact,
+.hero .button {
+  background: var(--sap-primary);
+  border-color: var(--sap-primary);
+  border-radius: 8px;
+  padding: 12px 14px;
+  min-height: 44px;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+.button:hover {
+  background: var(--sap-primary-deep);
+  border-color: var(--sap-primary-deep);
+}
+.button.secondary,
+.hero .button.secondary {
+  background: white;
+  color: var(--sap-primary-deep);
+  border-color: #475e75;
+}
+.button.secondary:hover {
+  background: var(--sap-band-blue);
+}
+.text-link,
+.text-button,
+.case-link,
+.back-link {
+  color: var(--sap-primary);
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 400;
+}
+.hero-actions {
+  gap: 16px;
+}
+.icon-button {
+  border-radius: 8px;
+  color: var(--sap-primary);
+}
+.surface {
+  background: var(--sap-chrome);
+}
+.home-operations {
+  background: var(--sap-band-blue);
+}
+.section.surface:has(.principles) {
+  background: var(--sap-band-lavender);
+}
+.industry-strip {
+  background: var(--sap-canvas);
+  border-color: var(--sap-rule);
+}
+.industry-strip > .container > div {
+  font-size: 15px;
+  font-weight: 350;
+  color: var(--sap-list);
+}
+.capability-strip strong {
+  color: var(--sap-ink);
+  font-size: 32px;
+  font-weight: 500;
+}
+.capability-strip span {
+  color: var(--sap-meta);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.capability-strip svg,
+.service-row > svg:first-child,
+.principles svg {
+  color: var(--sap-primary);
+}
+.service-row h3,
+.principles h3,
+.case-content h3,
+.case-row h3,
+.resource-info h2 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.service-row p,
+.principles p,
+.case-row p,
+.system-row p,
+.case-detail-section p,
+.case-study-body p,
+.operation-notes > p,
+.protocol-layout p {
+  color: var(--sap-body);
+  font-size: 18px;
+  line-height: 1.5;
+}
+.service-row {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+.case-result strong,
+.case-comparison strong {
+  color: var(--sap-ink);
+  font-weight: 500;
+}
+.demo-label,
+.demo-notice,
+.content-note,
+.muted-note,
+.list-meta,
+.industry-label,
+.category,
+.field-caption,
+.case-result small,
+.field-error,
+.form-demo {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--sap-meta);
+}
+.field-error {
+  color: #aa0808;
+}
+.assurance-strip {
+  background: var(--sap-band-blue);
+  border-radius: 0;
+}
+.assurance-strip h3,
+.resource-help h3,
+.contact-note h3 {
+  font-size: 20px;
+  line-height: 1.3;
+}
+.assurance-strip p,
+.resource-help p {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--sap-list);
+}
+.customer-perspective > p,
+.customer-perspective > div > span {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--sap-list);
+}
+.faq-list summary {
+  color: var(--sap-ink);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.5;
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+.faq-list details p {
+  color: var(--sap-body);
+  font-size: 18px;
+  line-height: 1.5;
+}
+.faq-layout > div > p,
+.audit-copy > p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.audit-section {
+  background: var(--sap-chrome);
+  border-color: transparent;
+}
+.audit-copy h2 {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+.audit-form {
+  border-radius: 8px;
+  border-color: transparent;
+  padding: 32px;
+}
+.form-title h3 {
+  font-size: 20px;
+  line-height: 1.3;
+}
+.form-title > span,
+.consent label,
+.audit-privacy,
+.audit-phone span,
+.optional,
+.char-count {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--sap-meta);
+}
+.field label {
+  color: var(--sap-list);
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 400;
+}
+.field input,
+.field select,
+.field textarea {
+  color: var(--sap-body);
+  background-color: white;
+  border-color: #8999a8;
+  border-radius: 8px;
+  font-size: 16px;
+  line-height: 1.5;
+  padding: 10px 12px;
+}
+.field input::placeholder,
+.field textarea::placeholder {
+  color: var(--sap-meta);
+  font-size: 15px;
+}
+.field [aria-invalid="true"] {
+  border-color: #aa0808;
+}
+.check-list > li,
+.inline-checks > span {
+  color: var(--sap-list);
+  font-size: 15px;
+  font-weight: 350;
+  line-height: 1.4;
+}
+.check-list svg,
+.audit-phone > svg {
+  color: var(--sap-primary);
+}
+.page-intro {
+  background: var(--sap-primary-deep);
+  border-bottom-color: transparent;
+  padding-bottom: 56px;
+}
+.page-intro h1 {
+  color: white;
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+.page-intro p,
+.page-intro .eyebrow,
+.page-intro .breadcrumb,
+.page-intro .breadcrumb > span {
+  color: white;
+}
+.page-intro .eyebrow {
+  font-size: 14px;
+}
+.breadcrumb {
+  font-size: 15px;
+  line-height: 1.4;
+}
+.tabs button {
+  font-size: 15px;
+  font-weight: 400;
+  min-height: 44px;
+  color: var(--sap-nav);
+  border-radius: 0;
+}
+.tabs button.active {
+  background: var(--sap-canvas);
+  border-color: transparent;
+  border-bottom-color: var(--sap-primary);
+  color: var(--sap-primary);
+  font-weight: 500;
+}
+.option-grid button {
+  border-radius: 8px;
+  color: var(--sap-nav);
+  font-size: 15px;
+}
+.option-grid button.selected {
+  background: var(--sap-band-blue);
+  border-color: var(--sap-primary);
+  color: var(--sap-primary);
+}
+.planning-results {
+  background: var(--sap-band-blue);
+}
+.result-list dt,
+.system-specs,
+.case-description > div,
+.operation-notes dt,
+.operation-notes dd {
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--sap-list);
+}
+.result-list dd {
+  color: var(--sap-ink);
+}
+.unit-label,
+.result-list small {
+  color: var(--sap-meta);
+  font-size: 14px;
+}
+.system-row h3,
+.case-study-body h2,
+.operation-notes h3 {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+.case-comparison,
+.case-expanded {
+  background: var(--sap-chrome);
+  border-radius: 8px;
+}
+.case-comparison > span,
+.case-comparison small,
+.case-comparison p {
+  color: var(--sap-meta);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.telemetry {
+  border-radius: 12px;
+  border-color: transparent;
+  background: var(--sap-canvas);
+}
+.telemetry-head > span:first-child {
+  font-size: 15px;
+  color: var(--sap-ink);
+}
+.site-select-row select {
+  font-size: 15px;
+  color: var(--sap-list);
+}
+.telemetry-metrics > div > span {
+  font-size: 14px;
+  color: var(--sap-meta);
+}
+.uptime strong,
+.telemetry-metrics strong {
+  color: var(--sap-ink);
+  font-family: var(--font-ui);
+}
+.uptime strong > span,
+.telemetry-metrics small,
+.conductivity,
+.conductivity small,
+.telemetry-foot,
+.telemetry-foot a,
+.chart-title > span {
+  font-size: 14px;
+  color: var(--sap-meta);
+}
+.status-badge {
+  font-size: 14px;
+  border-color: transparent;
+  border-radius: 4px;
+  background: var(--sap-band-blue);
+  color: var(--sap-primary-deep);
+}
+.status-badge > span {
+  background: var(--sap-primary);
+}
+.mini-chart i {
+  background: #d1efff;
+}
+.mini-chart i:nth-last-child(-n + 3) {
+  background: var(--sap-sky);
+}
+.process-flow {
+  border-radius: 12px;
+  border-color: var(--sap-rule);
+}
+.process-top,
+.process-description {
+  background: var(--sap-chrome);
+}
+.process-top h3 {
+  font-size: 20px;
+  line-height: 1.2;
+}
+.process-top > span,
+.process-subtitle,
+.process-sensors {
+  font-size: 14px;
+  color: var(--sap-meta);
+  line-height: 1.5;
+}
+.process-name,
+.process-description-label {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--sap-ink);
+}
+.process-description p {
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--sap-body);
+}
+.process-stages > button.active {
+  background: var(--sap-band-blue);
+  border-color: var(--sap-primary);
+}
+.process-icon {
+  color: var(--sap-primary);
+}
+.table-toolbar .tabs button {
+  font-size: 14px;
+}
+.search-field {
+  border-radius: 8px;
+  border-color: #8999a8;
+}
+.search-field input {
+  font-size: 15px;
+  color: var(--sap-body);
+}
+.search-field input::placeholder {
+  color: var(--sap-meta);
+}
+table {
+  font-size: 15px;
+}
+th,
+td {
+  color: var(--sap-list);
+  padding: 12px 16px;
+}
+thead {
+  background: var(--sap-chrome);
+}
+thead th {
+  color: var(--sap-meta);
+  font-size: 14px;
+}
+tbody th {
+  color: var(--sap-ink);
+}
+td small,
+th small {
+  color: var(--sap-meta);
+  font-size: 14px;
+}
+.calculator-results strong {
+  color: var(--sap-ink);
+}
+.calculator-results > div > span,
+.calculator-results p {
+  font-size: 14px;
+  color: var(--sap-meta);
+}
+.downloads h3 {
+  font-size: 20px;
+}
+.downloads p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.contact-methods strong {
+  font-size: 24px;
+  color: var(--sap-primary);
+  font-weight: 500;
+}
+.contact-methods span,
+.contact-methods small,
+.hub-list .eyebrow,
+.hub-note,
+.hub-list p {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--sap-list);
+}
+.site-footer {
+  background: var(--sap-band);
+  border-color: transparent;
+}
+.footer-main h2 {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--sap-ink);
+}
+.footer-main > div > a:not(.brand),
+.footer-brand > p,
+.footer-address,
+.footer-bottom,
+.footer-brand > .demo-label {
+  color: var(--sap-nav);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.footer-brand .brand {
+  font-size: 22px;
+}
+.footer-brand .brand small {
+  font-size: 9px;
+}
+.water-circulation {
+  color: var(--sap-meta);
+}
+.circulation-heading > span,
+.water-circulation figcaption,
+.diagram-caption {
+  color: var(--sap-meta);
+  fill: var(--sap-meta);
+  font-size: 12px;
+  letter-spacing: 0;
+}
+.flow-toggle {
+  color: var(--sap-primary-deep);
+  font-size: 14px;
+  border-color: #475e75;
+  border-radius: 8px;
+  min-height: 44px;
+  padding: 8px 9px;
+  background: white;
+}
+.flow-label,
+.industry-label-svg {
+  fill: var(--sap-list);
+  font-size: 15px;
+}
+.purification-label {
+  fill: var(--sap-primary-deep);
+  font-family: var(--font-ui);
+  font-size: 12px;
+}
+.circulation-pipe {
+  stroke: #b5d7ee;
+}
+.circulation-pipe.feed {
+  stroke: #b6c0c9;
+}
+.flow-packet {
+  stroke: var(--sap-primary);
+}
+.feed-packet {
+  stroke: var(--sap-meta);
+}
+.industry-halo,
+.purification-ring {
+  fill: var(--sap-band-blue);
+}
+.purification-ring {
+  stroke: #a6c8e3;
+}
+.circulation-key {
+  background: var(--sap-primary);
+}
+.trend-chart polyline {
+  stroke: var(--sap-primary);
+}
+.trend-chart circle {
+  stroke: var(--sap-primary);
+  fill: var(--sap-canvas);
+}
+.trend-chart text {
+  fill: var(--sap-meta);
+  font-family: var(--font-ui);
+}
+@media (max-width: 1190px) {
+  .desktop-nav {
+    gap: 12px;
+  }
+  .desktop-nav a {
+    font-size: 14px;
+  }
+  .header-inner {
+    gap: 16px;
+  }
+}
+@media (max-width: 1000px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+  .hero .button {
+    font-size: 15px;
+  }
+  .hero-checks span {
+    font-size: 14px;
+  }
+  .telemetry-metrics > div {
+    padding-left: 12px;
+  }
+  .circulation-heading > span {
+    font-size: 12px;
+  }
+}
+@media (max-width: 760px) {
+  .section {
+    padding-top: 56px;
+    padding-bottom: 56px;
+  }
+  .hero {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+  .section-heading h2,
+  .home-operations-copy h2 {
+    font-size: 28px;
+  }
+  .hero-copy > p {
+    font-size: 20px;
+  }
+  .header-inner {
+    gap: 8px;
+  }
+  .button,
+  .hero .button {
+    font-size: 16px;
+  }
+  .brand {
+    font-size: 20px;
+  }
+  .footer-brand .brand {
+    font-size: 20px;
+  }
+  .audit-copy h2 {
+    font-size: 28px;
+  }
+  .audit-form {
+    padding: 24px;
+  }
+}
+@media (max-width: 480px) {
+  .hero h1,
+  .page-intro h1 {
+    font-size: 36px;
+  }
+  .hero h1 {
+    line-height: 1.2;
+  }
+  .header-actions > .button {
+    font-size: 13px;
+    padding: 10px 9px;
+  }
+  .brand {
+    font-size: 18px;
+  }
+  .brand small {
+    font-size: 8px;
+  }
+  .hero .button {
+    font-size: 14px;
+    padding: 12px 14px;
+  }
+  .hero-checks span {
+    font-size: 12px;
+  }
+  .hero-tag {
+    font-size: 12px;
+  }
+  .hero-actions {
+    gap: 8px;
+  }
+  .capability-strip strong {
+    font-size: 20px;
+  }
+  .capability-strip span {
+    font-size: 12px;
+  }
+  .industry-strip > .container > div {
+    font-size: 12px;
+  }
+  .industry-strip-label {
+    font-size: 12px;
+  }
+  .section-heading h2,
+  .home-operations-copy h2 {
+    font-size: 26px;
+    line-height: 1.2;
+  }
+  .service-row h3,
+  .principles h3,
+  .case-row h3 {
+    font-size: 20px;
+  }
+  .service-row p,
+  .principles p,
+  .case-row p {
+    font-size: 18px;
+  }
+  .process-top h3 {
+    font-size: 18px;
+  }
+  .process-top > span {
+    font-size: 12px;
+  }
+  .process-name {
+    font-size: 14px;
+  }
+  .process-subtitle {
+    font-size: 12px;
+  }
+  .field input,
+  .field select,
+  .field textarea {
+    font-size: 16px;
+  }
+  .audit-form {
+    padding: 24px 16px;
+  }
+  .form-title h3 {
+    font-size: 18px;
+  }
+  .form-title > span {
+    font-size: 12px;
+  }
+  .form-title {
+    gap: 8px;
+  }
+  .consent label {
+    font-size: 14px;
+  }
+  .field label {
+    font-size: 15px;
+  }
+  .planning-inputs > .form-grid .field label,
+  .calculator-layout .field label {
+    font-size: 14px;
+  }
+  .telemetry-head > span:first-child {
+    font-size: 14px;
+  }
+  .telemetry .demo-label {
+    font-size: 12px;
+  }
+  .site-select-row select {
+    font-size: 14px;
+  }
+  .status-badge {
+    font-size: 12px;
+  }
+  .telemetry-metrics > div > span,
+  .telemetry-metrics small,
+  .uptime strong > span {
+    font-size: 12px;
+  }
+  .telemetry-foot,
+  .telemetry-foot a {
+    font-size: 12px;
+  }
+  .circulation-heading > span {
+    font-size: 12px;
+  }
+  .water-circulation figcaption {
+    font-size: 10px;
+  }
+  .industry-label-svg {
+    font-size: 13px;
+  }
+  .unit-label {
+    font-size: 12px;
+  }
+  .case-expanded h2 {
+    font-size: 24px;
+  }
+  .contact-methods strong {
+    font-size: 20px;
+  }
+}

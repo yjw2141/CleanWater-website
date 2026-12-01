@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
-import { Factory, X } from "lucide-react";
+import { Factory, X } from "../components/icons";
 import { CASE_STUDIES } from "../data/roData";
 import { PageIntro, SectionHeading, Tabs, DemoNotice } from "../components/UI";
 import AuditForm from "../components/AuditForm";

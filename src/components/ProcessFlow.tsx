@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Droplets, Filter, Gauge, Layers3, Sparkles } from "lucide-react";
+import { Droplets, Filter, Gauge, Layers3, Sparkles } from "./icons";
 import { PROCESS_STAGES } from "../data/roData";
 const icons = [Droplets, Filter, Gauge, Layers3, Sparkles];
 export default function ProcessFlow() {

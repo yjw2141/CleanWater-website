@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Check, SlidersHorizontal } from "lucide-react";
+import { Check, SlidersHorizontal } from "../components/icons";
 import { SOLUTION_SYSTEMS } from "../data/roData";
 import { DemoNotice, PageIntro, SectionHeading } from "../components/UI";
 import AuditForm from "../components/AuditForm";

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Download, Search, Calculator, FileText } from "lucide-react";
+import { Download, Search, Calculator, FileText } from "../components/icons";
 import { MEMBRANE_SPECS } from "../data/roData";
 import { resources } from "../data";
 import { DemoNotice, PageIntro, SectionHeading, Tabs } from "../components/UI";

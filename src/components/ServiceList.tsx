@@ -7,7 +7,7 @@ import {
   Settings2,
   Wrench,
   Plus,
-} from "lucide-react";
+} from "./icons";
 import { SERVICES } from "../data/roData";
 const icons = [Factory, FlaskConical, Activity, RefreshCw, Settings2, Wrench];
 export default function ServiceList() {

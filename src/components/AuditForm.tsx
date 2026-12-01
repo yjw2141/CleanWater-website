@@ -5,7 +5,7 @@ import {
   Phone,
   ClipboardCheck,
   ShieldCheck,
-} from "lucide-react";
+} from "./icons";
 import { BRAND_ASSETS } from "../data/roData";
 type Values = {
   company: string;

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ChevronRight } from "lucide-react";
+import { ChevronRight } from "./icons";
 import { CASE_STUDIES } from "../data/roData";
 import type { CaseStudy } from "../types";
 export function CaseList({

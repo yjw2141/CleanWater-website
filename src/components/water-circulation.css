@@ -1,0 +1,251 @@
+.water-circulation {
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  color: var(--sap-primary);
+}
+.circulation-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 8px 12px;
+  border-bottom: 1px solid var(--sap-rule);
+}
+.circulation-heading > span {
+  font-size: 14px;
+  letter-spacing: 0;
+  color: var(--sap-primary);
+}
+.flow-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  min-width: 80px;
+  background: transparent;
+  border: 1px solid var(--sap-rule);
+  border-radius: var(--radius);
+  color: var(--sap-primary);
+  font-size: 14px;
+  padding: 7px 10px;
+  white-space: nowrap;
+}
+.flow-toggle:hover {
+  background: var(--sap-canvas);
+}
+.flow-toggle:disabled {
+  opacity: 0.7;
+}
+.water-circulation > div[role="img"] > svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.water-circulation .circulation-mobile {
+  display: none;
+}
+.circulation-pipe {
+  stroke: var(--sap-rule);
+  stroke-width: 2;
+  fill: none;
+}
+.circulation-pipe.feed {
+  stroke: var(--sap-rule);
+}
+.flow-packet {
+  fill: none;
+  stroke: var(--sap-primary);
+  stroke-width: 3;
+  stroke-dasharray: 3 97;
+  stroke-dashoffset: 100;
+  animation: water-flow 12s linear infinite;
+  opacity: 0.85;
+}
+.feed-packet {
+  stroke: var(--sap-primary);
+  stroke-dasharray: 2 31.333;
+  animation-duration: 7s;
+}
+.packet-1 {
+  animation-delay: -4s;
+}
+.packet-2 {
+  animation-delay: -8s;
+}
+.second-packet {
+  animation-delay: -6s;
+  opacity: 0.45;
+  stroke-width: 2;
+}
+.packet-1.second-packet {
+  animation-delay: -10s;
+}
+.packet-2.second-packet {
+  animation-delay: -2s;
+}
+.purification-ring {
+  fill: var(--sap-canvas);
+  stroke: var(--sap-rule);
+  stroke-width: 1;
+}
+.flow-label {
+  fill: var(--sap-primary);
+  font-size: 14px;
+  font-family: var(--font-ui);
+}
+.purification-label {
+  fill: var(--sap-primary);
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.industry-halo {
+  fill: var(--sap-chrome);
+  opacity: 0.25;
+  animation: water-arrival 12s ease-in-out infinite;
+}
+.halo-1 {
+  animation-delay: -4s;
+}
+.halo-2 {
+  animation-delay: -8s;
+}
+.industry-label-svg {
+  fill: var(--sap-primary);
+  font-size: 14px;
+  font-family: var(--font-ui);
+}
+.diagram-caption {
+  fill: var(--sap-primary);
+  font-size: 14px;
+  letter-spacing: 0;
+  font-family: var(--font-ui);
+}
+.water-circulation figcaption {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--sap-primary);
+  letter-spacing: 0;
+  margin-top: 8px;
+}
+.circulation-key {
+  width: 20px;
+  height: 2px;
+  background: var(--sap-primary);
+}
+.motion-paused .flow-packet,
+.motion-paused .industry-halo {
+  animation-play-state: paused;
+}
+.home-operations-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.home-operations-copy h2 {
+  font-size: 32px;
+  line-height: 1.6;
+}
+.home-operations-copy > p {
+  margin-top: 20px;
+  font-size: 15px;
+}
+.home-operations-copy .text-link {
+  margin-top: 28px;
+}
+@keyframes water-flow {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes water-arrival {
+  0%,
+  60%,
+  100% {
+    opacity: 0.25;
+  }
+  72%,
+  83% {
+    opacity: 1;
+  }
+}
+@media (max-width: 1000px) {
+  .circulation-heading {
+    gap: 8px;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .circulation-heading > span {
+    font-size: 14px;
+    letter-spacing: 0;
+  }
+  .home-operations-layout {
+    gap: 40px;
+  }
+}
+@media (max-width: 760px) {
+  .water-circulation {
+    max-width: 580px;
+    margin: auto;
+  }
+  .home-operations-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .home-operations-copy h2 {
+    font-size: 32px;
+  }
+}
+@media (max-width: 480px) {
+  .water-circulation .circulation-desktop {
+    display: none;
+  }
+  .water-circulation .circulation-mobile {
+    display: block;
+  }
+  .circulation-heading > span {
+    font-size: 14px;
+    max-width: 180px;
+    line-height: 1.8;
+  }
+  .flow-toggle {
+    min-height: 40px;
+  }
+  .flow-label {
+    font-size: 15px;
+  }
+  .industry-label-svg {
+    font-size: 14px;
+  }
+  .water-circulation figcaption {
+    font-size: 14px;
+    letter-spacing: 0;
+  }
+  .home-operations-copy h2 {
+    font-size: 32px;
+  }
+  .home-operations-copy > p {
+    font-size: 15px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .water-circulation .flow-packet,
+  .water-circulation .industry-halo {
+    animation: none !important;
+  }
+  .water-circulation .flow-packet {
+    stroke-dasharray: none;
+    stroke-width: 2;
+    opacity: 0.55;
+  }
+  .water-circulation .industry-halo {
+    opacity: 0.65;
+  }
+}

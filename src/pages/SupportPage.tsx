@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Phone, Mail, MapPin, ClipboardList } from "lucide-react";
+import { Phone, Mail, MapPin, ClipboardList } from "../components/icons";
 import { BRAND_ASSETS, REGIONAL_HUBS } from "../data/roData";
 import { FAQ, PageIntro, SectionHeading, DemoNotice } from "../components/UI";
 import AuditForm from "../components/AuditForm";

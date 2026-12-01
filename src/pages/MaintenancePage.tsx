@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Check, Wrench } from "lucide-react";
+import { Check, Wrench } from "../components/icons";
 import Telemetry from "../components/Telemetry";
 import AuditForm from "../components/AuditForm";
 import { DemoNotice, PageIntro, SectionHeading, Tabs } from "../components/UI";

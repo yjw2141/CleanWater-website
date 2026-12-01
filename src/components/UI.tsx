@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { Plus, ChevronDown } from "lucide-react";
+import { Plus, ChevronDown } from "./icons";
 export function SectionHeading({
   eyebrow,
   title,

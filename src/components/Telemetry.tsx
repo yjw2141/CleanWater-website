@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Activity, ChevronDown, ShieldCheck } from "lucide-react";
+import { Activity, ChevronDown, ShieldCheck } from "./icons";
 import { TELEMETRY_SITES } from "../data/roData";
 import { Link } from "react-router-dom";
 export default function Telemetry({

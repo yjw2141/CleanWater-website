@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
-import { Droplets, Menu, X, Phone, Mail, ExternalLink } from "lucide-react";
+import { Droplets, Menu, X, Phone, Mail, ExternalLink } from "./icons";
 import { BRAND_ASSETS } from "../data/roData";
 export const navigation = [
   ["/solutions", "설비 솔루션"],
@@ -11,13 +11,13 @@ export const navigation = [
 ];
 export function Brand() {
   return (
-    <Link to="/" className="brand" aria-label="CleanWaterTech 홈">
+    <Link to="/" className="brand" aria-label="CleanWaterLabs 홈">
       <span className="brand-mark">
         <Droplets size={25} strokeWidth={1.8} />
       </span>
       <span>
-        CleanWater<span className="brand-light">Tech</span>
-        <small>RO SYSTEMS & ENGINEERING</small>
+        CleanWater<span className="brand-light">Labs</span>
+        <small>WATER SYSTEMS & ENGINEERING</small>
       </span>
     </Link>
   );
@@ -32,7 +32,7 @@ export default function Layout({ children }: { children: ReactNode }) {
       (pathname === "/contact"
         ? "현장 수질 진단 신청"
         : "산업용 RO 설비 및 O&M 엔지니어링");
-    document.title = `${title} | CleanWaterTech`;
+    document.title = `${title} | CleanWaterLabs`;
     if (hash)
       requestAnimationFrame(() =>
         document.getElementById(hash.slice(1))?.scrollIntoView(),
@@ -44,7 +44,7 @@ export default function Layout({ children }: { children: ReactNode }) {
       <a className="skip-link" href="#main">
         본문 바로가기
       </a>
-      <header className="site-header">
+      <header className={`site-header ${pathname === "/" ? "iwf-header" : ""}`}>
         <div className="container header-inner">
           <Brand />
           <nav className="desktop-nav" aria-label="주 메뉴">
@@ -128,7 +128,7 @@ export default function Layout({ children }: { children: ReactNode }) {
           </div>
           <div className="footer-bottom">
             <span>
-              © {new Date().getFullYear()} CleanWaterTech. All rights reserved.
+              © {new Date().getFullYear()} CleanWaterLabs. All rights reserved.
             </span>
             <span>
               연락처는 첨부 자료 기준 · 관제·성능·사례는 예시 데이터입니다.
